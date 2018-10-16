@@ -1,1 +1,0 @@
-Parcial de Práctica: URL
